@@ -1,3 +1,9 @@
+## Agenda
+ * May 3: 
+ * May 6:
+ * May 7:
+ * May 8:
+
 
 ## First 
 * Setup necessary test infrastructure @KULeuven: a docker-server that is as-close-as-possible-to-current-ximera.osu.edu-server
