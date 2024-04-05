@@ -1,5 +1,5 @@
 ## Agenda
- * May 3: 
+ * May 3: Presentations
  * May 6:
  * May 7:
  * May 8:
