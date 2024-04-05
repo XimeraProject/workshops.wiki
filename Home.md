@@ -18,6 +18,17 @@ The priority for workshop xv1 (5/2024) is:
 * identify supported/deprecated/obsolete/optional/wanted functionality. 
    * This will include a discussion on what should go in ximeraLatex (general, for *all* Ximera's, depending on Ximera-versions/releases) and what could go in a preamble.tex (per repo). 
 
+
+## Essentials of the Ximera document class
+* By default, the Ximera document class must display all content. All environments should indicate their beginning and ending, as well as their nesting. 
+* It needs to support all syntax for interactive elements. Sub-problems must be supported-numbering is necessary here.
+* By adding the option `handout` a PDF should be produced that is usable as a paper worksheet in an active learning classroom.
+* It must be easy to combine activities into a Xourse, to make a basic course package with a table of contents (I.e. a workbook).
+* Commands are camelCased, and usually not abbreviated. 
+
+
+
+
 See also the [[Timeline]], and the extended/extra topics infra.
 
 ## Other things to consider/discuss
