@@ -3,7 +3,10 @@ Welcome to the workshops wiki!
 
 Some points to consider (please add and or comment!) 
 
-## Priority for workshop xv1 (5/2024): get ximeraLatex ready for CTAN
+The priority for workshop xv1 (5/2024) is:
+
+#  Get ximeraLatex ready for CTAN
+
 * identify the (CTAN-policy-related) problem(s) to submit the current 'master' branch version to CTAN 
   * I heard something about complex C-code ...?)
   * which texlive version(s) to support ...? KULeuven uses a recent texlive now.
@@ -11,12 +14,7 @@ Some points to consider (please add and or comment!)
 * identify supported/deprecated/obsolete/optional/wanted functionality. 
    * This will include a discussion on what should go in ximeraLatex (general, for *all* Ximera's, depending on Ximera-versions/releases) and what could go in a preamble.tex (per repo). 
 
-
-## Agenda
- * May 3: 
- * May 6:
- * May 7:
- * May 8:
+See also the [[Timeline]], and the extended/extra topics infra.
 
 ## Other things to consider/discuss
 * explain/discuss some core concepts:
