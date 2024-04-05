@@ -11,6 +11,7 @@ Some points to consider (please add and or comment!)
 * identify supported/deprecated/obsolete/optional/wanted functionality. 
    * This will include a discussion on what should go in ximeraLatex (general, for *all* Ximera's, depending on Ximera-versions/releases) and what could go in a preamble.tex (per repo). 
 
+
 ## Agenda
  * May 3: 
  * May 6:
@@ -18,7 +19,6 @@ Some points to consider (please add and or comment!)
  * May 8:
 
 ## Other things to consider/discuss
-
 * explain/discuss some core concepts:
   * xloud: how is it supposed to work, what does exist, what is the planning?
   * gradebook: how is it supposed to work, what does exist, what is the planning?
@@ -32,4 +32,17 @@ Some points to consider (please add and or comment!)
     * overview of existing more technical documentation  (xloud/ximeraLatex/docker/... ?)
     * end-user documentation (if needed: could/should be self-evident, and if not repo-specific ...?)
     * FAQ/...?
+* Resolve all outstanding issues 
+* Review current default styling. The requirements of said styling are:  
+  * Display all content by default 
+  * Clearly display the ending/nesting of theorem-like environments.  
+  * By default,  the "handout" option should produce  a usable handout to be used in typical active learning classroom 
+* Provide various robust basic printStyle *.sty files 
+* Have a test repo that all future modifications will be tested against. I suggest:  
+
+    https://github.com/XimeraProject/examples
+* Document all behavior 
+* Comment all code 
+* Incorporate any new technology, desmos3d comes to mind 
+* Provide options for randomized numbers/problems.
 
