@@ -11,6 +11,10 @@ The priority for workshop xv1 (5/2024) is:
   * I heard something about complex C-code ...?)
   * which texlive version(s) to support ...? KULeuven uses a recent texlive now.
 * identify differences Ohio/UFlorida/KULeuven version
+* identify key issues with the current deploy process:
+  * The version of tikz on OSU's Ubuntu server is incompatible with the (newer) version of tikz on Bart's machine. 
+  * SVG-viewer missing issues
+  * Incompatibilities of the current xake version and tex.
 * identify supported/deprecated/obsolete/optional/wanted functionality. 
    * This will include a discussion on what should go in ximeraLatex (general, for *all* Ximera's, depending on Ximera-versions/releases) and what could go in a preamble.tex (per repo). 
 
