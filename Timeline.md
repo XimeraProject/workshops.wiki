@@ -1,5 +1,5 @@
 ## Agenda
- * May 3: Presentations
+ * May 3 (09:45 EDT / 15:45 Brussels) : Presentations
  * May 6:
  * May 7:
  * May 8:
