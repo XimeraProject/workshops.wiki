@@ -1,5 +1,8 @@
 ## Agenda
- * May 3 (09:45 EDT / 15:45 Brussels) : Presentations
+ * May 3: Presentations/organization
+    * (09:45 EDT / 15:45 CEST - 11:30 EDT / 17:30 CEST)
+    * 2 Hour Break 
+    * (13:30 EDT / 19:00 CEST - 17:30 EDT / 23:00 CEST)
  * May 6:
  * May 7:
  * May 8:
