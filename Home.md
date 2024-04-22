@@ -1,9 +1,9 @@
-Welcome to the workshops wiki!
+Welcome to the XIMERA Workshops wiki!
 
 
 Some points to consider (please add and or comment!) 
 
-The priority for workshop xv1 (5/2024) is:
+The priority for workshop XV1 (5/2024) is:
 
 #  Get ximeraLatex ready for CTAN
 
