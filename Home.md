@@ -9,6 +9,7 @@ The priority for workshop XV1 (5/2024) is:
 
 * identify the (CTAN-policy-related) problem(s) to submit the current 'master' branch version to CTAN 
   * I heard something about complex C-code ...?)
+  * https://ctan.org/help/upload-pkg?lang=en
   * which texlive version(s) to support ...? KULeuven uses a recent texlive now.
 * identify differences Ohio/UFlorida/KULeuven version
 * identify key issues with the current deploy process:
