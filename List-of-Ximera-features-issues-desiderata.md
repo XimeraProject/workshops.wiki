@@ -1,5 +1,9 @@
 
- (important ones to be moved to Issues somewhere ...?)
+ (important topics to be moved to Issues somewhere ...?)
+
+## Architecture / design
+ * what functionality should be in ximeraLatex, what in preamble/printstyle ?
+ * how to manage dependencies between Ximera-server and ximeraLatex ?
 
 ## Layout
  * (KULeuven version) not good enough on mobile/touch
