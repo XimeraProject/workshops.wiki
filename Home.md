@@ -11,6 +11,11 @@ We presented and discussed Ximera documentclass  development. While the goal of 
 
 ### Activites
 * *.cls files and *.4ht files were submitted by all deploying institutions. 
+* Diffs were run and analyzed on the files to produce a "combined" branch of ximeraLatex
+* Example files from UF and OSU will be used to make a master example directory.
+* Discussed various feature requests
+
+
 
 
 Some points to consider (please add and or comment!) 
