@@ -1,9 +1,9 @@
 # Ximera Virtual Workshop 1: Submit to CTAN
 
 ## General information
-Dates: 5/3, 5/6-5/8/2024
-Participants: Bart Snapp, Jim Fowler, Jason Nowell, Wim Obbles, Andrew Yarmola, Claire Merriman, Anna Davis. 
-Goals: Submit the Ximera document class to CTAN; Plan next workshop for deploying in Docker.
+* *Dates:* 5/3, 5/6-5/8/2024
+* Participants: Bart Snapp, Jim Fowler, Jason Nowell, Wim Obbles, Andrew Yarmola, Claire Merriman, Anna Davis. 
+* Goals: Submit the Ximera document class to CTAN; Plan next workshop for deploying in Docker.
 
 
 Some points to consider (please add and or comment!) 
