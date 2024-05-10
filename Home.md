@@ -5,6 +5,13 @@
 * **Participants:** Bart Snapp, Jim Fowler, Jason Nowell, Wim Obbles, Andrew Yarmola, Claire Merriman, Anna Davis. 
 * **Goals:** Align the deploying Ximera document classes; Fix critical bugs and implement easy features; Submit the Ximera document class to CTAN; Plan next workshop for deploying in Docker.
 
+## Friday 5/3/2024
+
+We presented and discussed Ximera documentclass  development. While the goal of this workshop is “submission to CTAN” it is pointed out, that if we are deploying with a Docker App, then the Ximera documentclass can be installed there, thus making local installation redundant. 
+
+### Activites
+* *.cls files and *.4ht files were submitted by all deploying institutions. 
+
 
 Some points to consider (please add and or comment!) 
 
